@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Sundays at 4, Grandpa Joe forgets my name but mouths 'take me home' in "
-    "'Country Roads'; my thumb replays the chorus 6 times, and his nurses "
-    "now queue it before his medicine."
+    "For 14 weeks 'Such Great Heights' was longest in my headphones on the "
+    "winter bus; my thumb replays its stereo synth beeps before 'come down "
+    "now,' and Rosa at the till still hums them."
 )
 
 
