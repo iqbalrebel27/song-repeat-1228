@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "11 closing shifts at Rosa's diner, Phoebe Bridgers' 'Motion Sickness' "
-    "loops as I mop table 6 at 11:40; my thumb rewinds the breath before "
-    "'I hate you for what you did,' and Rosa sings it to the till."
+    "Sundays at 4, Grandpa Joe forgets my name but mouths 'take me home' in "
+    "'Country Roads'; my thumb replays the chorus 6 times, and his nurses "
+    "now queue it before his medicine."
 )
 
 
